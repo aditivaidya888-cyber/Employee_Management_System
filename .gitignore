@@ -1,0 +1,15 @@
+/build/
+**/*.class
+.github/modernize/
+/lib/jcalendar-1.4/bin/
+/lib/jcalendar-1.4/doc/
+/lib/jcalendar-1.4/src/
+/lib/jcalendar-1.4/readme.txt
+/lib/jcalendar-1.4/lib/junit-4.6.jar
+/lib/mysql-connector-j-9.6.0/CHANGES
+/lib/mysql-connector-j-9.6.0/INFO_BIN
+/lib/mysql-connector-j-9.6.0/INFO_SRC
+/lib/mysql-connector-j-9.6.0/README
+/lib/mysql-connector-j-9.6.0/build.xml
+/lib/mysql-connector-j-9.6.0/src/
+/lib/sqlitejdbc-v056.jar
