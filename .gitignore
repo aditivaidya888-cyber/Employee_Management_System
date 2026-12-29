@@ -1,6 +1,7 @@
 /build/
 **/*.class
 .github/modernize/
+/src/employee/management/system/Conn.java
 /lib/jcalendar-1.4/bin/
 /lib/jcalendar-1.4/doc/
 /lib/jcalendar-1.4/src/

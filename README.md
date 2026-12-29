@@ -9,6 +9,6 @@ A Java Swing desktop application for managing employee records. It includes logi
 
 ## Run on Windows
 
-Run `run.bat` from the project directory. It compiles the application into `build/` and launches it.
+This repository intentionally excludes `src/employee/management/system/Conn.java`. Provide your own `employee.management.system.Conn` implementation at that path, configured for your MySQL database, before running `run.bat`.
 
-The default database connection is `jdbc:mysql://localhost:3306/employeemanagement` with user `root` and an empty password. Configure your local MySQL connection before running the application.
+Then run `run.bat` from the project directory. It compiles the application into `build/` and launches it.
